@@ -11,14 +11,14 @@ const port = process.env.PORT || 3000;
 
 // middleware 
 app.use(express.json())
-app.use(cors())
+app.use(cors({
+   origin: [
+    "http://localhost:5173",
+    "https://meta-blog-app-two.vercel.app/"
+  ]
+}))
 
-// {
-//    origin: [
-//     "http://localhost:5173",
-//     "https://your-frontend.vercel.app"
-//   ]
-// }
+
 
 
 ConnectDb().then(()=>{
