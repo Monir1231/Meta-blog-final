@@ -14,7 +14,7 @@ app.use(express.json())
 app.use(cors({
   origin: [
     "http://localhost:5173",
-    "https://meta-blog-final-dusky.vercel.app"
+    "https://meta-blog-app-eta.vercel.app"
   ],
   credentials: true
 }))
